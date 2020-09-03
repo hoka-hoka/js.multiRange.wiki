@@ -39,7 +39,7 @@ interface JQuery {
 Для сообщения о событиях использовался патерн Publish-Subscribe в виде реализации класса EventEmitter. Главные методы этой реализации - "on" для добавления обработчиков и "emit" для вызова обработчика.
 
 <p align="center">
-<img src="https://github.com/hoka-hoka/multirange/raw/readme/UML.png"/>
+<img src="https://raw.githubusercontent.com/hoka-hoka/multirange/master/UML.png"/>
 </p>
 <div align="center">Рисунок 1 - UML-диаграмма приложения</div>
 
